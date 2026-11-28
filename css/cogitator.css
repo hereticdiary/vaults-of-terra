@@ -96,3 +96,31 @@
     max-height:400px;
   }
 }
+
+
+/* Adaptive image column: reserve only the space the illustration needs */
+.glossary-layout{
+  grid-template-columns:fit-content(50%) minmax(0,1fr);
+  column-gap:clamp(12px,1.8vw,26px);
+  align-items:start;
+}
+.glossary-layout > .glossary-image{
+  width:auto;
+  max-width:100%;
+  height:auto;
+  max-height:470px;
+  justify-self:start;
+  margin:0;
+  object-fit:contain;
+}
+@media(max-width:760px){
+  .glossary-layout{
+    grid-template-columns:minmax(0,1fr);
+    row-gap:16px;
+  }
+  .glossary-layout > .glossary-image{
+    justify-self:center;
+    max-width:min(100%,360px);
+    max-height:400px;
+  }
+}
