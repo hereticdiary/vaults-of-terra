@@ -124,3 +124,9 @@
     max-height:400px;
   }
 }
+
+
+/* Do not render the optional illustration element when an entry has no image */
+.glossary-image[hidden]{
+  display:none !important;
+}
