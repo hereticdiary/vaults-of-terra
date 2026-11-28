@@ -55,3 +55,7 @@
 .glossary-image{display:block;width:auto;max-width:100%;height:clamp(300px,34vw,470px);max-height:470px;object-fit:contain;object-position:center;margin:0;border:1px solid rgba(216,183,107,.5);box-shadow:none;background:transparent}
 .glossary-copy{min-width:0}
 @media(max-width:760px){.glossary-layout{grid-template-columns:minmax(0,1fr)}.glossary-image{width:auto;height:auto;max-width:min(100%,360px);max-height:400px;margin:0 auto}}
+
+/* Personnel dossier subcategories */
+.archive-subcategory{padding:13px 8px 6px;color:var(--gold);font-size:10px;letter-spacing:.16em;border-bottom:1px solid rgba(216,183,107,.18);margin:4px 0 5px}
+.archive-subcategory:first-child{padding-top:7px}
