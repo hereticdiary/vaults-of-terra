@@ -1,170 +1,70 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101713">
-<title>Имперский когитатор — Крипты Терры</title>
-<link rel="stylesheet" href="css/cogitator.css">
-</head>
-<body>
-<header class="top">
-  <a href="index.html" class="brand">← HERETIC DIARY / КРИПТЫ ТЕРРЫ</a>
-  <div class="status"><i></i> СИСТЕМА АКТИВНА <span>ДОПУСК: III</span></div>
-</header>
-<div class="layout">
-<aside class="sidebar">
-  <div class="side-title">АРХИВ ДЕЛА <b>VT-001</b></div>
-  <div class="side-sub">VAULTS OF TERRA / INQUISITION</div>
-  <nav class="archive-nav" aria-label="Архивные разделы">
-    <button class="nav-main active" data-page="overview"><span class="nav-number">00</span><span>Досье трилогии</span></button>
-    <div class="nav-group">
-      <button class="nav-main" data-toggle="terra" aria-expanded="false"><span class="nav-number">01</span><span>Архив Терры</span><i class="chevron">›</i></button>
-      <div class="nav-sub" id="group-terra">
-        <button data-page="terra-portrait">Лицо Святой Терры</button>
-        <button data-page="terra-depths">Нижние уровни</button>
-        <button data-page="sanguinala">Праздник Сангвиналы</button>
-      </div>
-    </div>
-    <div class="nav-group">
-      <button class="nav-main" data-toggle="people" aria-expanded="false"><span class="nav-number">02</span><span>Досье персон</span><i class="chevron">›</i></button>
-      <div class="nav-sub" id="group-people">
-        <button data-page="crowl">Эразм Кроул</button>
-        <button data-page="spinoza">Люче Спиноза</button>
-        <button data-page="rev">Мальдо Рев</button>
-        <button data-page="hazad">Ниир Хазад</button>
-        <button data-page="gorghius">Горгий</button>
-        <button data-page="others">Другие фигуранты</button>
-      </div>
-    </div>
-    <div class="nav-group">
-      <button class="nav-main" data-toggle="investigation" aria-expanded="false"><span class="nav-number">03</span><span>Материалы расследования</span><i class="chevron">›</i></button>
-      <div class="nav-sub" id="group-investigation">
-        <button data-page="false-angel">Ложный Ангел</button>
-        <button data-page="golden-throne">Золотой Трон</button>
-        <button data-page="hollow-mountain">Полая гора и Астрономикон</button>
-        <button data-page="rift">Кадия и Великий разлом</button>
-        <button data-page="stories">Сопутствующие рассказы</button>
-      </div>
-    </div>
-    <div class="nav-group">
-      <button class="nav-main sealed" data-toggle="classified" aria-expanded="false"><span class="nav-number">04</span><span>Засекреченные данные</span><i class="chevron">›</i></button>
-      <div class="nav-sub" id="group-classified">
-        <button data-page="spoilers">Сюжетные раскрытия</button>
-      </div>
-    </div>
-  </nav>
-  <div class="side-foot">TERRA · IMPERIAL PALACE<br>МАТЕРИАЛЫ ДЕЛА СОХРАНЕНЫ</div>
-</aside>
-<main class="screen">
-  <div class="screen-head">
-    <div><small>МАРШРУТ / <span id="crumb">ДОСЬЕ ТРИЛОГИИ</span></small><h1 id="heading">Досье трилогии</h1></div>
-    <div class="lights"><i></i><i></i><i></i></div>
-  </div>
-  <section class="page active" id="overview">
-    <div class="intro"><span class="label">АРХИВНОЕ ДЕЛО VT-001 · ОБЗОР</span><h2>Крипты Терры</h2>
-      <p>Трилогия Криса Райта — скандалы, интриги и расследования Инквизиции в самых мрачных уголках Святой Терры. Выберите том, чтобы открыть его досье, или воспользуйтесь разделами архива слева.</p>
-    </div>
-    <div class="book-grid">
-      <button class="book-card" data-page="terra-portrait">
-        <span class="book-cover"><img src="https://books.google.com/books/content?id=z51czwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Обложка книги Прогнивший трон" loading="lazy"></span>
-        <span class="book-index">ТОМ I · 001</span><strong>Прогнивший трон</strong><small>THE CARRION THRONE</small>
-        <span class="book-hint">Открыть записи тома ↗</span>
-      </button>
-      <button class="book-card" data-page="hollow-mountain">
-        <span class="book-cover"><img src="https://books.google.com/books/content?id=wOz0xgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Обложка книги Полая гора" loading="lazy"></span>
-        <span class="book-index">ТОМ II · 002</span><strong>Полая гора</strong><small>THE HOLLOW MOUNTAIN</small>
-        <span class="book-hint">Открыть записи тома ↗</span>
-      </button>
-      <button class="book-card" data-page="spoilers">
-        <span class="book-cover"><img src="https://books.google.com/books/content?id=cudtzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Обложка книги Тёмный город" loading="lazy"></span>
-        <span class="book-index">ТОМ III · 003</span><strong>Тёмный город</strong><small>THE DARK CITY</small>
-        <span class="book-hint">Открыть записи тома ↗</span>
-      </button>
-    </div>
-    <div class="archive-note"><span class="note-mark">✦</span><div><b>Примечание архивариуса</b><p>Основу досье составляют заметки и цитаты из видеорецензии. Дополнительные пояснения отмечены отдельно. В материалах присутствуют спойлеры.</p></div></div>
-  </section>
-
-  <section class="page" id="terra-portrait">
-    <div class="intro"><span class="label">АРХИВ ТЕРРЫ · ЗАПИСЬ 001</span><h2>Лицо Святой Терры</h2><p>Первое знакомство Люче Спинозы с Террой становится для читателя возможностью увидеть столицу Империума не только как святыню, но и как огромный, истощённый мир.</p></div>
-    <article class="quote-entry"><div class="entry-meta">ЦИТАТА 001 <span>ПРОГНИВШИЙ ТРОН</span></div><blockquote>«Святая Терра — настоящее чудо Галактики, изумляющее до глубины души. Ни один драгоценный камень не сверкал столь ярко, и ни одна язва не была столь зловонной».</blockquote><p class="comment">Святая, величественная, центр Империума… а по факту гнилая яма. Простите, любители Терры, но это Крис Райт сказал, не я.</p><div class="entry-foot">ИСТОЧНИК: СЦЕНАРИЙ ВИДЕООТЗЫВА · ЦИТАТА ИЗ РОМАНА</div></article>
-    <article class="quote-entry"><div class="entry-meta">ЦИТАТА 002 <span>ПРОГНИВШИЙ ТРОН</span></div><blockquote>«Население Терры, как безнадежный опиумный наркоман, никак не могло насытиться. Колыбель человечества, словно мерзкий, истощенный ребенок, скорчилась в центре населенных людьми звездных систем и вытягивала из разбросанных по Галактике регионов всю, до последней капли, энергию, засасывая ее в свою жадную бездну».</blockquote><p class="comment">Чем дальше Люче погружается в этот мир, тем сильнее становится ощущение, что парадная Терра — только верхушка огромной помойки.</p><div class="entry-foot">ИСТОЧНИК: СЦЕНАРИЙ ВИДЕООТЗЫВА · ЦИТАТА ИЗ РОМАНА</div></article>
-    <article class="quote-entry"><div class="entry-meta">ЦИТАТА 003 <span>ПРОГНИВШИЙ ТРОН</span></div><blockquote>«Настоящее лицо этого мира можно увидеть только опустившись на самый низ».</blockquote><p class="comment">И именно туда нам вместе с Люче и предстоит отправиться.</p><div class="entry-foot">ИСТОЧНИК: СЦЕНАРИЙ ВИДЕООТЗЫВА · ЦИТАТА ИЗ РОМАНА</div></article>
-  </section>
-
-  <section class="page" id="terra-depths">
-    <div class="intro"><span class="label">АРХИВ ТЕРРЫ · ЗАПИСЬ 002</span><h2>Нижние уровни</h2><p>Терра открывается Спинозе постепенно: парадный образ Святой планеты сменяется её неприглядной изнанкой.</p></div>
-    <article class="entry"><div class="entry-meta">НАБЛЮДЕНИЕ АРХИВАРИУСА <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Парадная сторона и изнанка</h3><p>В сценарии отдельно отмечено, как Райт противопоставляет величие Терры её истощению. По мере погружения Люче в расследование становится заметно, что настоящее лицо мира скрыто далеко от торжественных фасадов.</p><div class="entry-foot">ОСНОВА: ЛИЧНОЕ НАБЛЮДЕНИЕ ИЗ ВИДЕООТЗЫВА</div></article>
-  </section>
-
-  <section class="page" id="sanguinala">
-    <div class="intro"><span class="label">АРХИВ ТЕРРЫ · ЗАПИСЬ 003</span><h2>Праздник Сангвиналы</h2><p>Спиноза прибывает на Терру в разгар подготовки праздника в честь Сангвиния и его подвига.</p></div>
-    <article class="entry"><div class="entry-meta">КОНТЕКСТ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Память о Сангвинии</h3><p>Видеосценарий отмечает праздничную атмосферу и контраст между почитанием героя и мрачной реальностью Терры.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
-  </section>
-
-  <section class="page" id="crowl">
-    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 001</span><h2>Эразм Кроул</h2><p>Инквизитор, работодатель Спинозы и центральная фигура расследования.</p></div>
-    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Инквизитор с собственными методами</h3><p>Опытный, жёсткий, подозрительный и циничный человек. Первое впечатление о Кроуле складывается из образа в монолитной чёрной броне и сцены допроса. Он ближе к радикалам, тогда как Спиноза в начале истории придерживается строгих принципов.</p><p>У Кроула не просто небольшая группа помощников: в его распоряжении крепость, штат работников, охрана и оперативники.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА · ОБРАЗ И ЛИЧНОЕ ВПЕЧАТЛЕНИЕ</div></article>
-  </section>
-
-  <section class="page" id="spinoza">
-    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 002</span><h2>Люче Спиноза</h2><p>Дознаватель, прибывшая на Терру и поступившая на службу к Эразму Кроулу.</p></div>
-    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ВСЯ ТРИЛОГИЯ</span></div><h3>От принципов к самостоятельности</h3><p>В начале истории Спиноза прямолинейна, принципиальна и готова полностью посвятить себя служению Империуму. Она не привыкла к уловкам и компромиссам.</p><p>По мере событий её взгляд на наставника и саму систему меняется. Спинозе приходится самостоятельно решать, где заканчивается служение Императору и начинается одержимость расследованием.</p><blockquote>«Как-то раз вы сказали, что хотели переделать меня… вы преуспели».</blockquote><div class="entry-foot">ИСТОЧНИК: СЦЕНАРИЙ ВИДЕООТЗЫВА · ФИНАЛЬНАЯ ЦИТАТА</div></article>
-  </section>
-
-  <section class="page" id="rev">
-    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 003</span><h2>Мальдо Рев</h2><p>Капитан штурмовиков и один из ближайших людей Кроула.</p></div>
-    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Верный помощник</h3><p>Военный специалист, который помогает инквизитору в расследовании. Рев очень предан Кроулу, понимает его с полуслова и работает с ним уже долгие годы.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
-  </section>
-
-  <section class="page" id="hazad">
-    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 004</span><h2>Ниир Хазад</h2><p>Новый член команды Кроула, появляющийся во второй книге.</p></div>
-    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ПОЛАЯ ГОРА</span></div><h3>Ассасин</h3><p>Хазад была связана с расследованием Кроула ещё в первой книге. В команде она становится крайне опасным специалистом, которого отправляют туда, где обычные методы уже не работают.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
-  </section>
-
-  <section class="page" id="gorghius">
-    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 005</span><h2>Горгий</h2><p>Череп-сервитор, который сопровождает историю Кроула на протяжении трилогии.</p></div>
-    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ТЁМНЫЙ ГОРОД</span></div><h3>Хранитель хроники</h3><p>Как выясняется, Горгий способен сохранять часть своего сознания и ведёт своеобразную хронику будней Кроула. Через его записи Спиноза узнаёт наставника с другой стороны — таким, каким он был до того, как Терра нанесла ему непоправимый ущерб.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
-  </section>
-
-  <section class="page" id="others">
-    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 006</span><h2>Другие фигуранты</h2><p>Персонажи, которых ты отдельно отметила в сценарии.</p></div>
-    <article class="entry"><div class="entry-meta">АРХИВИСТ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Юлия Гук</h3><p>Архивист Кроула. Не главный герой, но, по твоему замечанию, интересная личность, добавляющая книге атмосферу. И ещё вы тёзки.</p></article>
-    <article class="entry"><div class="entry-meta">КУСТОДЕС <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Наврадаран</h3><p>Кустодес, знакомство с которым происходит в ходе расследования Кроула. В сценарии отдельно отмечен странный поворот с освобождением Рева из крепости Адептус Арбитрес.</p></article>
-    <article class="entry"><div class="entry-meta">ЛОРД ТЕРРЫ <span>ТЁМНЫЙ ГОРОД</span></div><h3>Клеопатра Аркс</h3><p>Одна из Лордов Терры. В сценарии упоминается её назначенный помощник, препятствующий цели Спинозы и Кроула — спасти Золотой Трон.</p></article>
-  </section>
-
-  <section class="page" id="false-angel">
-    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 001</span><h2>Ложный Ангел</h2><p>Дело, с которого начинается расследование Кроула.</p></div>
-    <article class="entry"><div class="entry-meta">УЛИКА / КУЛЬТ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Ритуальные убийства</h3><p>Кроул и его команда расследуют серию странных ритуальных убийств на Терре, связанных с таинственным культом, известным как «Ложный Ангел». Постепенно становится ясно, что за ними скрывается нечто гораздо более серьёзное — заговор, уходящий высоко, вплоть до Императорского дворца.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
-  </section>
-
-  <section class="page" id="golden-throne">
-    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 002</span><h2>Золотой Трон</h2><p>Тайна, которая постепенно вытесняет первоначальное дело о ритуальных убийствах.</p></div>
-    <article class="entry"><div class="entry-meta">КЛЮЧЕВАЯ ЛИНИЯ <span>ВСЯ ТРИЛОГИЯ</span></div><h3>Цена расследования</h3><p>В сценарии отмечено, как дело о культе отходит на второй план, а в центре оказываются Лорды Терры, ксеносы, договор и тайна, непосредственно затрагивающая Императора и Золотой Трон. В третьей книге цель Спинозы и Кроула — спасти Трон — становится одной из центральных задач.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
-  </section>
-
-  <section class="page" id="hollow-mountain">
-    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 003</span><h2>Полая гора и Астрономикон</h2><p>Название второй книги получает объяснение в ходе расследования.</p></div>
-    <article class="entry"><div class="entry-meta">СПРАВКА ИЗ ВИДЕООТЗЫВА <span>ПОЛАЯ ГОРА</span></div><h3>Что скрывается за названием</h3><p>Полая гора — название палаты Астрономикона, где находится сам Астрономикон и заседает один из Лордов Терры. Именно эта деталь стала для тебя одним из открытий второй книги.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
-  </section>
-
-  <section class="page" id="rift">
-    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 004</span><h2>Кадия и Великий разлом</h2><p>Момент, когда события книг складываются в общую картину современного лора.</p></div>
-    <article class="entry"><div class="entry-meta">ХРОНОЛОГИЧЕСКИЙ КОНТЕКСТ <span>ПОЛАЯ ГОРА</span></div><h3>«Мы потеряли Кадию»</h3><p>Эта фраза стала для тебя точкой, в которой части пазла сложились: повествование связано с текущими событиями вселенной, Великим разломом и его последствиями.</p><div class="entry-foot">ОСНОВА: ЛИЧНОЕ ВПЕЧАТЛЕНИЕ ИЗ ВИДЕООТЗЫВА</div></article>
-  </section>
-
-  <section class="page" id="stories">
-    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 005</span><h2>Сопутствующие рассказы</h2><p>Два рассказа, которые ты отдельно рекомендуешь учитывать при чтении истории.</p></div>
-    <article class="entry"><div class="entry-meta">РАССКАЗ <span>СЕРЕБРЯНЫЙ</span></div><h3>«Серебряный»</h3><p>Ближе знакомит читателя с Люче Спинозой и рассказывает, как она получила в своё распоряжение Серебряного — крозиус капелана. Его можно читать до первой книги, но в сценарии ты рекомендуешь всё-таки обратиться к нему после неё.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА · РЕКОМЕНДАЦИЯ ПО ПОРЯДКУ ЧТЕНИЯ</div></article>
-    <article class="entry"><div class="entry-meta">РАССКАЗ <span>ДОПРОС САЛЬВОРА ЛЕРМЕНТОВА</span></div><h3>«Допрос Сальвора Лерментова»</h3><p>Рассказ о реалиях Инквизиции. В нём на допросе появляется один из героев первой книги. Ты советуешь читать его после «Прогнившего трона»: даже благие намерения не отменяют последствий нарушения закона и конфликта с Инквизицией.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА · РЕКОМЕНДАЦИЯ ПО ПОРЯДКУ ЧТЕНИЯ</div></article>
-  </section>
-
-  <section class="page" id="spoilers">
-    <div class="intro"><span class="label">УРОВЕНЬ ДОПУСКА IV · СПОЙЛЕРЫ</span><h2>Засекреченные данные</h2><p>Далее раскрываются важные сюжетные события трилогии. Продолжайте только в том случае, если готовы к спойлерам.</p></div>
-    <div class="redacted"><div class="stamp">ДОСТУП РАЗРЕШЁН</div><h3>Финальные события</h3><p>В третьей книге Спиноза продолжает поиски Кроула, узнаёт о его прошлом через записи Горгия и сталкивается с борьбой за спасение Золотого Трона. Финальная фраза их разговора становится для тебя эмоциональным завершением истории: «Как-то раз вы сказали, что хотели переделать меня… вы преуспели».</p></div>
-  </section>
-  <footer>МАТЕРИАЛЫ АРХИВА · HERETICDIARY · VT-001</footer>
-</main>
-</div>
-<script src="js/cogitator.js"></script>
-</body></html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#020905"><title>Архив Терры — когитатор</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap');
+:root{--green:#54e58b;--green2:#1c9b58;--gold:#d8b76b;--gold-bright:#f3d58d;--red:#c83d32;--red-light:#f06a55;--ink:#020905;--line:rgba(91,195,120,.32)}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#020503;color:var(--green);font-family:'Share Tech Mono','Courier New',monospace}body{display:grid;place-items:center}
+#screen{position:relative;width:min(100vw,177.7778vh);height:min(100vh,56.25vw);aspect-ratio:16/9;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,rgba(15,80,42,.22),transparent 65%),linear-gradient(145deg,#07140b,#020805 58%,#08150b);isolation:isolate}
+#screen:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:8;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.19) 4px),linear-gradient(90deg,rgba(28,255,116,.025),transparent 25%,transparent 75%,rgba(28,255,116,.025);opacity:.7}
+#screen:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:9;box-shadow:inset 0 0 100px #000,inset 0 0 22px rgba(49,210,104,.12)}
+.header{height:8.5%;min-height:38px;background:linear-gradient(180deg,#d14a3b,#8d211d);border-bottom:2px solid #e5b56b;display:flex;align-items:center;justify-content:space-between;padding:0 3.2%;color:#ffe3b3;letter-spacing:.16em;font-size:clamp(10px,.85vw,17px);text-shadow:0 1px 2px #54110d;position:relative;z-index:3}.header-left{display:flex;align-items:center;gap:1.1em}.seal{font-size:1.45em;color:#ffe1a0;text-shadow:0 0 8px #ffd47a}.header-right{display:flex;align-items:center;gap:2.5em;font-size:.82em}.live{color:#fff0cb}.live:before{content:"";display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#ffdc8d;margin-right:.7em;box-shadow:0 0 10px #ffe1a0;animation:blink 1.2s infinite}@keyframes blink{50%{opacity:.22}}
+.frame{position:absolute;inset:8.5% 2.3% 3.5%;border:1px solid rgba(216,183,107,.4);background:rgba(0,8,4,.18);padding:1.3%;z-index:1}.terminal{position:relative;width:100%;height:100%;background:radial-gradient(ellipse at 50% 45%,rgba(10,48,24,.25),transparent 72%),linear-gradient(180deg,rgba(0,13,6,.97),rgba(2,14,7,.98));box-shadow:inset 0 0 45px rgba(0,0,0,.9),0 0 18px rgba(28,190,88,.08);overflow:hidden}.terminal:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 5px,rgba(66,255,125,.025) 6px);pointer-events:none}
+.archive-sidebar{position:absolute;z-index:4;left:0;top:0;bottom:0;width:21.5%;padding:2.2% 1.25%;border:1px solid rgba(216,183,107,.42);border-radius:9px;background:linear-gradient(180deg,rgba(8,28,15,.99),rgba(3,13,7,.99));box-shadow:inset -10px 0 24px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:1.2%}.archive-head{font-size:clamp(10px,.85vw,16px);letter-spacing:.15em;color:var(--gold);padding-bottom:8%;border-bottom:1px solid rgba(216,183,107,.35);display:flex;justify-content:space-between;align-items:center}.archive-head small{color:var(--red-light);font-size:.72em}.archive-list{display:flex;flex-direction:column;gap:3px;overflow:auto;padding-right:2px}.archive-group{margin-top:5px}.group-toggle{width:100%;display:flex;align-items:center;gap:5px;text-align:left;background:transparent;border:0;color:#43895c;padding:5px 3px;cursor:pointer;font:clamp(8px,.62vw,12px) 'Share Tech Mono',monospace;letter-spacing:.08em}.group-toggle .arrow{margin-left:auto;color:var(--gold);transition:transform .2s}.group-toggle[aria-expanded=true] .arrow{transform:rotate(90deg)}.group-items{display:none;flex-direction:column;gap:4px;padding:2px 0 5px 5px}.group-items.open{display:flex}.archive-item{width:100%;text-align:left;background:linear-gradient(90deg,rgba(20,49,28,.7),rgba(5,19,10,.45));border:1px solid rgba(69,135,83,.32);border-left:3px solid #285b38;color:#8bc99c;padding:7px 6px;cursor:pointer;font:clamp(8px,.68vw,13px) 'Share Tech Mono',monospace;line-height:1.2;transition:.18s}.archive-item:hover{border-color:var(--gold);color:var(--gold-bright)}.archive-item.active{border-color:var(--gold);border-left-color:var(--red-light);color:var(--gold-bright);background:linear-gradient(90deg,rgba(105,48,31,.36),rgba(19,35,19,.7));box-shadow:inset 0 0 12px rgba(216,183,107,.08)}.archive-item .code{display:block;color:#477c56;font-size:.75em;margin-bottom:3px}.archive-item.active .code{color:var(--red-light)}.archive-foot{margin-top:auto;border-top:1px dashed rgba(216,183,107,.25);padding-top:7%;color:#477c56;font-size:clamp(7px,.56vw,10px);line-height:1.5}
+.main-display{position:absolute;left:22.8%;right:0;top:0;bottom:0;border:1px solid rgba(216,183,107,.42);border-radius:9px;background:linear-gradient(145deg,rgba(4,19,9,.96),rgba(1,9,4,.98));box-shadow:inset 0 0 34px rgba(0,0,0,.68),0 0 15px rgba(32,143,69,.08);overflow:hidden}.sysline{position:absolute;left:2.1%;right:2.1%;top:2.3%;display:flex;justify-content:space-between;gap:1em;color:var(--green2);font-size:clamp(8px,.7vw,13px);letter-spacing:.08em;border-bottom:1px dashed rgba(68,192,105,.2);padding-bottom:.8%;z-index:2}.sysline .alert{color:var(--red-light);animation:blink 1.8s infinite}
+.content{position:absolute;left:9%;right:9%;top:15%;bottom:13%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;z-index:3}.label{font-size:clamp(10px,.9vw,17px);letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin-bottom:2%;text-shadow:0 0 12px rgba(216,183,107,.25)}.label:before{content:"[ ";color:var(--red-light)}.label:after{content:" ]";color:var(--red-light)}.divider{width:44%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin-bottom:2.6%;position:relative}.divider:after{content:"✠";position:absolute;left:50%;top:50%;transform:translate(-50%,-55%);color:var(--red-light);background:#06120a;padding:0 .7em;font-size:clamp(12px,1vw,19px)}
+#quote{max-width:100%;color:#8df5ae;font-family:'VT323','Share Tech Mono',monospace;font-size:clamp(25px,2.65vw,51px);line-height:1.12;letter-spacing:.025em;text-shadow:0 0 8px rgba(64,255,130,.25);white-space:pre-wrap;overflow-wrap:anywhere}.gold-word{color:var(--gold-bright);text-shadow:0 0 10px rgba(243,213,141,.38)}.red-word{color:var(--red-light);text-shadow:0 0 10px rgba(240,106,85,.35)}.char{opacity:0;transition:opacity .035s linear}.char.visible{opacity:1}.cursor{display:inline-block;width:.48em;height:.92em;background:var(--gold-bright);vertical-align:-.08em;margin-left:.1em;animation:blink .75s steps(2,start) infinite;box-shadow:0 0 12px var(--gold)}.author{margin-top:3%;font-size:clamp(11px,.95vw,18px);letter-spacing:.17em;color:var(--gold-bright);text-transform:uppercase}.book{margin-top:.7%;font-size:clamp(9px,.7vw,13px);letter-spacing:.14em;color:#70b987}
+.binary{position:absolute;top:14%;bottom:12%;width:8%;overflow:hidden;display:flex;flex-direction:column;justify-content:space-around;color:rgba(53,190,96,.2);font-size:clamp(8px,.7vw,14px);line-height:1.65;letter-spacing:.12em;z-index:2;pointer-events:none;user-select:none}.binary.left{left:2.8%;text-align:left}.binary.right{right:2.8%;text-align:right;color:rgba(216,183,107,.19)}.binary span{white-space:nowrap;animation:binaryPulse 3s ease-in-out infinite}@keyframes binaryPulse{0%,100%{opacity:.35}50%{opacity:1}}
+.stamp{position:absolute;right:5%;bottom:5%;border:2px solid rgba(200,61,50,.78);color:rgba(240,106,85,.88);padding:.55em .9em;font-size:clamp(9px,.8vw,15px);letter-spacing:.18em;transform:rotate(-7deg);opacity:0;transition:opacity .45s;z-index:4}.stamp.show{opacity:.9}
+.bottom{position:absolute;left:3.5%;right:3.5%;bottom:2.2%;display:flex;align-items:center;justify-content:space-between;color:#39885a;font-size:clamp(7px,.58vw,11px);letter-spacing:.13em;z-index:3}.lights{display:flex;gap:.8em}.light{width:.62em;height:.62em;border-radius:50%;background:#263a2c}.light.green{background:var(--green);box-shadow:0 0 9px var(--green);animation:blink 2s infinite}.light.gold{background:var(--gold);box-shadow:0 0 8px var(--gold);animation:blink 1.5s infinite}.light.red{background:var(--red);box-shadow:0 0 8px var(--red);animation:blink 1.1s infinite}.progress{height:3px;width:22%;background:#17301e;overflow:hidden}.progress span{display:block;width:0;height:100%;background:linear-gradient(90deg,var(--green2),var(--gold));box-shadow:0 0 9px var(--green)}
+#overview{display:none;width:100%;height:100%;flex-direction:column;align-items:center;justify-content:center}#overview.visible{display:flex}.overview-title{font:clamp(22px,2.6vw,48px) 'VT323',monospace;color:var(--gold-bright);letter-spacing:.12em;margin:0 0 1%;text-shadow:0 0 14px #d8b76b55}.overview-sub{font-size:clamp(8px,.68vw,13px);color:#70b987;letter-spacing:.16em;margin-bottom:3%}.book-grid{width:90%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%}.book-card{min-width:0;padding:2.5%;background:linear-gradient(145deg,rgba(18,54,29,.55),rgba(2,12,6,.85));border:1px solid rgba(216,183,107,.36);color:var(--green);cursor:pointer;display:flex;flex-direction:column;align-items:center;transition:border-color .2s,background .2s}.book-card:hover{border-color:var(--gold-bright);background:rgba(42,63,34,.55)}.cover-wrap{height:clamp(100px,18vh,205px);width:100%;display:flex;align-items:center;justify-content:center;background:#030906;border:1px solid rgba(216,183,107,.3);margin-bottom:8%}.cover-wrap img{width:100%;height:100%;object-fit:contain;display:block}.cover-placeholder{display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:var(--gold);font:clamp(11px,1.1vw,20px) Georgia,serif;line-height:1.2}.book-no{color:var(--red-light);font-size:clamp(7px,.58vw,11px);letter-spacing:.13em}.book-name{font:clamp(12px,1.2vw,22px) Georgia,serif;color:#e4d5b0;margin:5px 0}.book-en{font-size:clamp(7px,.56vw,10px);color:#70b987;letter-spacing:.07em}.book-action{font-size:clamp(7px,.58vw,11px);color:var(--gold);margin-top:8%}.overview-note{font-size:clamp(7px,.58vw,11px);color:#477c56;margin-top:3%;letter-spacing:.08em}
+#editor{position:absolute;right:2%;top:12%;width:min(410px,38%);max-height:82%;overflow:auto;padding:16px;background:rgba(2,12,6,.97);border:1px solid var(--gold);box-shadow:0 12px 50px #000;z-index:20;font:13px Arial,sans-serif;display:none}#editor.open{display:block}#editor h3{margin:0 0 12px;color:var(--gold);letter-spacing:.12em;font-size:13px}#editor label{display:block;color:#9de5b0;margin:10px 0 5px}#editor input,#editor textarea{width:100%;background:#06180c;border:1px solid #39784d;color:#c8f6d3;padding:8px;font:13px 'Courier New',monospace}#editor textarea{height:115px;resize:vertical}#editor button{background:#192719;border:1px solid var(--gold);color:#f1dba7;padding:8px 11px;margin:10px 6px 0 0;cursor:pointer}#help{position:absolute;bottom:.55%;left:50%;transform:translateX(-50%);z-index:30;color:#648a6b;font:9px Arial,sans-serif;letter-spacing:.08em;opacity:.75;white-space:nowrap}.clean #help{display:none}
+@media(max-width:900px){.archive-sidebar{width:24%;padding:2% 1%}.main-display{left:25.5%}.content{left:6%;right:6%}.book-grid{gap:2%}.cover-wrap{height:clamp(80px,15vh,150px)}}
+</style></head><body><div id="screen">
+<header class="header"><div class="header-left"><span class="seal">✠</span><span>КОГИТАТОР · ОРДО МАЛЛЕУС · АРХИВ ТЕРРЫ</span></div><div class="header-right"><span class="live">СИСТЕМА АКТИВНА</span><span>ЗАПИСЬ 001</span></div></header>
+<div class="frame"><div class="terminal">
+<aside class="archive-sidebar"><div class="archive-head"><span>АРХИВЫ</span><small>● ONLINE</small></div><div class="archive-group" style="color:var(--gold);font-size:clamp(8px,.62vw,12px);letter-spacing:.14em;margin:3% 0 1%">ТЕРРА / КРИПТЫ ТЕРРЫ</div><nav class="archive-list" id="archiveList"></nav><div class="archive-foot">ВЫБЕРИТЕ ЗАПИСЬ<br>ДЛЯ ЗАГРУЗКИ<br><span style="color:var(--gold)">✠</span> ДОСТУП ПО ПРОТОКОЛУ<br>ИНКВИЗИЦИИ</div></aside>
+<section class="main-display"><div class="sysline"><span>+++ ПРОТОКОЛ АРХИВНОЙ ЗАПИСИ АКТИВИРОВАН. СЛАВА ОМНИССИИ. +++</span><span class="alert">ДОСТУП РАЗРЕШЁН</span></div><div class="binary left" id="binaryLeft"></div><div class="binary right" id="binaryRight"></div>
+<main class="content"><div id="overview" class="visible"><div class="label">ДОСЬЕ ТРИЛОГИИ · VT-001</div><div class="divider"></div><h1 class="overview-title">КРИПТЫ ТЕРРЫ</h1><div class="overview-sub">КРИС РАЙТ · ТРИ РОМАНА · ОДНО РАССЛЕДОВАНИЕ</div><div class="book-grid">
+<button class="book-card" data-book="carrion"><span class="cover-wrap"><img loading="lazy" decoding="async" src="https://books.google.com/books/content?id=z51czwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Обложка Прогнивший трон" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="cover-placeholder" hidden>ПРОГНИВШИЙ<br>ТРОН</span></span><span class="book-no">ТОМ I · 001</span><span class="book-name">Прогнивший трон</span><span class="book-en">THE CARRION THRONE</span><span class="book-action">ОТКРЫТЬ ДОСЬЕ ↗</span></button>
+<button class="book-card" data-book="hollow"><span class="cover-wrap"><img loading="lazy" decoding="async" src="https://books.google.com/books/content?id=wOz0xgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Обложка Полая гора" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="cover-placeholder" hidden>ПОЛАЯ<br>ГОРА</span></span><span class="book-no">ТОМ II · 002</span><span class="book-name">Полая гора</span><span class="book-en">THE HOLLOW MOUNTAIN</span><span class="book-action">ОТКРЫТЬ ДОСЬЕ ↗</span></button>
+<button class="book-card" data-book="dark"><span class="cover-wrap"><img loading="lazy" decoding="async" src="https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781800262454/the-dark-city-9781800262454_hr.jpg" alt="Обложка Тёмный город" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="cover-placeholder" hidden>ТЁМНЫЙ<br>ГОРОД</span></span><span class="book-no">ТОМ III · 003</span><span class="book-name">Тёмный город</span><span class="book-en">THE DARK CITY</span><span class="book-action">ОТКРЫТЬ ДОСЬЕ ↗</span></button></div><div class="overview-note">ВЫБЕРИТЕ ТОМ ИЛИ ОТКРОЙТЕ РАЗДЕЛ АРХИВА СЛЕВА</div></div>
+<div id="quoteView" hidden><div class="label" id="recordLabel">АРХИВ ТЕРРЫ · ФРАГМЕНТ 001</div><div class="divider"></div><div id="quote"></div><div class="author" id="author">КРИС РАЙТ</div><div class="book" id="book">«ПРОГНИВШИЙ ТРОН»</div></div></main><div class="stamp" id="stamp">ЗАПИСЬ СОХРАНЕНА</div></section>
+</div></div>
+<footer class="bottom"><span id="serial">TERRA / ARCHIVE / 000</span><div class="progress"><span id="progressFill"></span></div><div class="lights"><i class="light green"></i><i class="light gold"></i><i class="light red"></i><i class="light green"></i><i class="light gold"></i></div><span>+++ END OF EXTRACT +++</span></footer>
+<div id="editor"><h3>НАСТРОЙКА АРХИВНОЙ ЗАПИСИ</h3><p style="color:#77927d;line-height:1.45">Выбранный архив можно загрузить из боковой панели. Здесь редактируются его текст и оформление.</p><label>Заголовок / номер фрагмента</label><input id="inLabel"><label>Цитата</label><textarea id="inQuote"></textarea><label>Выделить золотым (через запятую)</label><input id="inGold"><label>Выделить красным (через запятую)</label><input id="inRed"><label>Автор</label><input id="inAuthor"><label>Книга</label><input id="inBook"><label>Номер архива</label><input id="inSerial"><button id="apply">ПРИМЕНИТЬ И ПОВТОРИТЬ</button><button id="close">ЗАКРЫТЬ</button><p style="color:#77927d">E — настройки · R — повторить · F — полный экран · H — подсказки.</p></div><div id="help">E — EDIT · R — REPLAY · F — FULLSCREEN · H — HIDE HINTS</div></div>
+<script>
+const $=id=>document.getElementById(id);let typingTimer=null,progressTimer=null,current=null;
+const archives=[
+{id:'001',group:'terra',title:'Лицо Святой Терры',label:'АРХИВ ТЕРРЫ · ФРАГМЕНТ 001',quote:'Святая Терра — настоящее чудо Галактики, изумляющее до глубины души. Ни один драгоценный камень не сверкал столь ярко, и ни одна язва не была столь зловонной.',author:'КРИС РАЙТ',book:'«ПРОГНИВШИЙ ТРОН»',gold:'чудо Галактики, драгоценный камень',red:'язва, зловонной'},
+{id:'002',group:'terra',title:'Жажда Терры',label:'АРХИВ ТЕРРЫ · ФРАГМЕНТ 002',quote:'Население Терры, как безнадежный опиумный наркоман, никак не могло насытиться. Колыбель человечества, словно мерзкий, истощенный ребенок, скорчилась в центре населенных людьми звездных систем и вытягивала из разбросанных по Галактике регионов всю, до последней капли, энергию, засасывая ее в свою жадную бездну.',author:'КРИС РАЙТ',book:'«ПРОГНИВШИЙ ТРОН»',gold:'Колыбель человечества',red:'опиумный наркоман, мерзкий, жадную бездну'},
+{id:'003',group:'terra',title:'Нижние уровни',label:'АРХИВ ТЕРРЫ · ФРАГМЕНТ 003',quote:'Настоящее лицо этого мира можно увидеть только опустившись на самый низ.',author:'КРИС РАЙТ',book:'«ПРОГНИВШИЙ ТРОН»',gold:'Настоящее лицо',red:'самый низ'},
+{id:'004',group:'terra',title:'Праздник Сангвиналы',label:'АРХИВ ТЕРРЫ · ФРАГМЕНТ 004',quote:'Спиноза прибывает на Терру в разгар подготовки праздника в честь Сангвиния и его подвига.',author:'АРХИВАРИУС',book:'«ПРОГНИВШИЙ ТРОН»',gold:'Сангвиния',red:''},
+{id:'010',group:'people',title:'Эразм Кроул',label:'ДОСЬЕ ПЕРСОН · 001',quote:'Опытный, жёсткий, подозрительный и циничный инквизитор. Он ближе к радикалам, тогда как Спиноза в начале истории придерживается строгих принципов. В его распоряжении крепость, штат работников, охрана и оперативники.',author:'АРХИВАРИУС',book:'«ПРОГНИВШИЙ ТРОН»',gold:'Эразм Кроул',red:'радикалам'},
+{id:'011',group:'people',title:'Люче Спиноза',label:'ДОСЬЕ ПЕРСОН · 002',quote:'В начале истории Спиноза прямолинейна, принципиальна и готова полностью посвятить себя служению Империуму. По мере событий её взгляд на наставника и саму систему меняется.',author:'АРХИВАРИУС',book:'ВСЯ ТРИЛОГИЯ',gold:'принципиальна',red:''},
+{id:'012',group:'people',title:'Мальдо Рев',label:'ДОСЬЕ ПЕРСОН · 003',quote:'Капитан штурмовиков и один из ближайших людей Кроула. Рев очень предан инквизитору, понимает его с полуслова и работает с ним уже долгие годы.',author:'АРХИВАРИУС',book:'«ПРОГНИВШИЙ ТРОН»',gold:'предан',red:''},
+{id:'013',group:'people',title:'Ниир Хазад',label:'ДОСЬЕ ПЕРСОН · 004',quote:'Ассасин, новый член команды Кроула, появляющийся во второй книге. Хазад была связана с расследованием ещё в первой книге.',author:'АРХИВАРИУС',book:'«ПОЛАЯ ГОРА»',gold:'Ассасин',red:''},
+{id:'014',group:'people',title:'Горгий',label:'ДОСЬЕ ПЕРСОН · 005',quote:'Череп-сервитор, который сопровождает историю Кроула. Горгий способен сохранять часть своего сознания и ведёт хронику будней инквизитора.',author:'АРХИВАРИУС',book:'«ТЁМНЫЙ ГОРОД»',gold:'хронику',red:''},
+{id:'015',group:'people',title:'Другие фигуранты',label:'ДОСЬЕ ПЕРСОН · 006',quote:'Юлия Гук — архивист Кроула. Наврадаран — кустодес, знакомство с которым происходит в ходе расследования. Клеопатра Аркс — одна из Лордов Терры.',author:'АРХИВАРИУС',book:'ТРЕХ КНИГИ',gold:'Юлия Гук, Наврадаран, Клеопатра Аркс',red:''},
+{id:'020',group:'case',title:'Ложный Ангел',label:'МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 001',quote:'Кроул и его команда расследуют серию странных ритуальных убийств на Терре, связанных с таинственным культом, известным как «Ложный Ангел». Постепенно становится ясно, что за ними скрывается нечто гораздо более серьёзное — заговор, уходящий высоко, вплоть до Императорского дворца.',author:'АРХИВАРИУС',book:'«ПРОГНИВШИЙ ТРОН»',gold:'Ложный Ангел',red:'ритуальных убийств'},
+{id:'021',group:'case',title:'Золотой Трон',label:'МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 002',quote:'Дело о культе отходит на второй план, а в центре оказываются Лорды Терры, ксеносы, договор и тайна, непосредственно затрагивающая Императора и Золотой Трон.',author:'АРХИВАРИУС',book:'ВСЯ ТРИЛОГИЯ',gold:'Золотой Трон',red:'тайна'},
+{id:'022',group:'case',title:'Полая гора и Астрономикон',label:'МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 003',quote:'Полая гора — название палаты Астрономикона, где находится сам Астрономикон и заседает один из Лордов Терры.',author:'АРХИВАРИУС',book:'«ПОЛАЯ ГОРА»',gold:'Астрономикон',red:''},
+{id:'023',group:'case',title:'Кадия и Великий разлом',label:'МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 004',quote:'«Мы потеряли Кадию». Эта фраза стала точкой, в которой части пазла сложились: повествование связано с Великим разломом и его последствиями.',author:'АРХИВАРИУС',book:'«ПОЛАЯ ГОРА»',gold:'Кадию, Великим разломом',red:''},
+{id:'024',group:'case',title:'Сопутствующие рассказы',label:'МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 005',quote:'«Серебряный» ближе знакомит читателя с Люче Спинозой и рассказывает, как она получила в своё распоряжение Серебряного — крозиус капелана. «Допрос Сальвора Лерментова» — рассказ о реалиях Инквизиции.',author:'АРХИВАРИУС',book:'ДОПОЛНИТЕЛЬНЫЕ РАССКАЗЫ',gold:'Серебряный',red:''},
+{id:'030',group:'sealed',title:'Сюжетные раскрытия',label:'ЗАСЕКРЕЧЕННЫЕ ДАННЫЕ · ДОПУСК IV',quote:'В третьей книге Спиноза продолжает поиски Кроула, узнаёт о его прошлом через записи Горгия и сталкивается с борьбой за спасение Золотого Трона. «Как-то раз вы сказали, что хотели переделать меня… вы преуспели».',author:'АРХИВАРИУС',book:'«ТЁМНЫЙ ГОРОД»',gold:'вы преуспели',red:'ЗАСЕКРЕЧЕНО'}
+];
+const groups=[{id:'start',code:'DATA / 000',name:'ДОСЬЕ ТРИЛОГИИ',start:true},{id:'terra',name:'АРХИВ ТЕРРЫ'},{id:'people',name:'ДОСЬЕ ПЕРСОН'},{id:'case',name:'МАТЕРИАЛЫ РАССЛЕДОВАНИЯ'},{id:'sealed',name:'ЗАСЕКРЕЧЕННЫЕ ДАННЫЕ'}];
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderNav(activeId='start'){const nav=$('archiveList');nav.innerHTML='';groups.forEach(g=>{if(g.start){const b=document.createElement('button');b.className='archive-item'+(activeId==='start'?' active':'');b.innerHTML='<span class="code">DATA / 000</span>ДОСЬЕ ТРИЛОГИИ';b.onclick=showOverview;nav.append(b);return}const wrap=document.createElement('div');wrap.className='archive-group';const toggle=document.createElement('button');toggle.className='group-toggle';toggle.innerHTML='<span>▸</span>'+g.name+'<span class="arrow">›</span>';toggle.setAttribute('aria-expanded',String(g.id===activeGroup));const items=document.createElement('div');items.className='group-items'+(g.id===activeGroup?' open':'');toggle.onclick=()=>{const open=!items.classList.contains('open');items.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));activeGroup=open?g.id:null};archives.filter(a=>a.group===g.id).forEach(a=>{const b=document.createElement('button');b.className='archive-item'+(a.id===activeId?' active':'');b.innerHTML='<span class="code">DATA / '+a.id+'</span>'+escapeHTML(a.title);b.onclick=()=>loadArchive(a.id);items.append(b)});wrap.append(toggle,items);nav.append(wrap)})}
+let activeGroup=null;
+function randomBits(n=34){return Array.from({length:n},()=>Math.random()>.5?'1':'0').join('')}
+function refreshBinary(){for(const id of ['binaryLeft','binaryRight']){const el=$(id);el.innerHTML='';for(let i=0;i<13;i++){const s=document.createElement('span');s.textContent=randomBits(22);s.style.opacity=(.25+Math.random()*.65).toFixed(2);s.style.animationDelay=(Math.random()*2).toFixed(2)+'s';el.append(s)}}}
+function splitTerms(value){return value.split(',').map(s=>s.trim()).filter(Boolean).sort((a,b)=>b.length-a.length)}
+function animate(){clearInterval(typingTimer);clearInterval(progressTimer);$('quote').innerHTML='';$('stamp').classList.remove('show');$('progressFill').style.width='0%';const text=$('inQuote').value||'';const gold=splitTerms($('inGold').value),red=splitTerms($('inRed').value);const all=[...gold.map(t=>({t,c:'gold-word'})),...red.map(t=>({t,c:'red-word'}))].sort((a,b)=>b.t.length-a.t.length);const chars=[];let i=0;while(i<text.length){const match=all.find(x=>text.slice(i,i+x.t.length).toLowerCase()===x.t.toLowerCase());if(match){const span=document.createElement('span');span.className=match.c;$('quote').append(span);for(let j=0;j<match.t.length;j++){const ch=document.createElement('span');ch.className='char';ch.textContent=text[i+j];span.append(ch);chars.push(ch)}i+=match.t.length}else{const ch=document.createElement('span');ch.className='char';ch.textContent=text[i];$('quote').append(ch);chars.push(ch);i++}}const cursor=document.createElement('span');cursor.className='cursor';if(chars.length)chars[0].before(cursor);else $('quote').append(cursor);const total=Math.max(12,Math.min(55,text.length*.105));const step=total*1000/Math.max(chars.length,1);let n=0;typingTimer=setInterval(()=>{if(n<chars.length){const current=chars[n++];current.classList.add('visible');current.after(cursor)}else{clearInterval(typingTimer);cursor.remove();$('stamp').classList.add('show')}},step);const start=performance.now();progressTimer=setInterval(()=>{const p=Math.min(100,(performance.now()-start)/(total*1000)*100);$('progressFill').style.width=p+'%';if(p>=100)clearInterval(progressTimer)},40);refreshBinary()}
+function apply(){ $('recordLabel').textContent=$('inLabel').value;$('author').textContent=$('inAuthor').value;$('book').textContent=$('inBook').value;$('serial').textContent='TERRA / ARCHIVE / '+$('inSerial').value;$('quote').style.fontSize=$('inQuote').value.length>230?'clamp(20px,2vw,38px)':'clamp(25px,2.65vw,51px)';animate()}
+function showOverview(){clearInterval(typingTimer);clearInterval(progressTimer);$('overview').classList.add('visible');$('quoteView').hidden=true;$('stamp').classList.remove('show');$('serial').textContent='TERRA / ARCHIVE / 000';renderNav('start');activeGroup=null;document.querySelectorAll('.group-items').forEach(x=>x.classList.remove('open'));document.querySelectorAll('.group-toggle').forEach(x=>x.setAttribute('aria-expanded','false'))}
+function loadArchive(id){const a=archives.find(x=>x.id===id);if(!a)return;current=a;$('overview').classList.remove('visible');$('quoteView').hidden=false;$('inLabel').value=a.label;$('inQuote').value=a.quote;$('inAuthor').value=a.author;$('inBook').value=a.book;$('inSerial').value=a.id;$('inGold').value=a.gold;$('inRed').value=a.red;apply();activeGroup=a.group;renderNav(id)}
+document.querySelectorAll('.book-card').forEach(b=>b.addEventListener('click',()=>{const group=b.dataset.book==='carrion'?'terra':b.dataset.book==='hollow'?'case':'sealed';const target=archives.find(a=>a.group===group);if(target)loadArchive(target.id)}));
+$('apply').onclick=apply;$('close').onclick=()=>$('editor').classList.remove('open');function full(){if(!document.fullscreenElement)document.documentElement.requestFullscreen?.();else document.exitFullscreen?.()}
+document.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='e')$('editor').classList.toggle('open');if(e.key.toLowerCase()==='r'){if(current)animate();else showOverview()}if(e.key.toLowerCase()==='f')full();if(e.key.toLowerCase()==='h')$('screen').classList.toggle('clean');if(e.key==='Escape')$('editor').classList.remove('open')});
+renderNav('start');showOverview();refreshBinary();setInterval(refreshBinary,4200);
+</script></body></html>
