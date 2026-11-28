@@ -59,3 +59,9 @@
 /* Personnel dossier subcategories */
 .archive-subcategory{padding:13px 8px 6px;color:var(--gold);font-size:10px;letter-spacing:.16em;border-bottom:1px solid rgba(216,183,107,.18);margin:4px 0 5px}
 .archive-subcategory:first-child{padding-top:7px}
+
+/* Keep glossary and personnel illustrations within half of the content area */
+.glossary-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(20px,3vw,42px);align-items:start}
+.glossary-image{display:block;width:100%;max-width:100%;height:auto;max-height:470px;object-fit:contain;object-position:center top;margin:0;border:1px solid rgba(216,183,107,.5);box-shadow:none;background:transparent}
+.glossary-layout.no-image{grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.glossary-layout{grid-template-columns:minmax(0,1fr)}.glossary-image{width:min(100%,360px);max-height:400px;margin:0 auto}}
