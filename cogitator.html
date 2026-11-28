@@ -1,6 +1,170 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101713"><title>Имперский когитатор — Крипты Терры</title><link rel="stylesheet" href="css/cogitator.css"></head><body><header class="top"><a href="index.html" class="brand">← HERETIC DIARY / КРИПТЫ ТЕРРЫ</a><div class="status"><i></i> СИСТЕМА АКТИВНА <span>ДОПУСК: III</span></div></header><div class="layout"><aside class="sidebar"><div class="side-title">АРХИВ ДЕЛА <b>VT-001</b></div><div class="side-sub">VAULTS OF TERRA / INQUISITION</div><button class="tab active" data-tab="records"><span>01</span> Архивные записи</button><button class="tab" data-tab="people"><span>02</span> Досье персон</button><button class="tab" data-tab="board"><span>03</span> Доска расследования</button><button class="tab" data-tab="materials"><span>04</span> Материалы дела</button><button class="tab sealed" data-tab="classified"><span>05</span> Засекреченные данные <em>СЕКРЕТНО</em></button><div class="side-foot">TERRA · IMPERIAL PALACE<br>МАТЕРИАЛЫ ДЕЛА СОХРАНЕНЫ</div></aside><main class="screen"><div class="screen-head"><div><small>МАРШРУТ / <span id="crumb">АРХИВНЫЕ ЗАПИСИ</span></small><h1 id="heading">Архивные записи</h1></div><div class="lights"><i></i><i></i><i></i></div></div>
-<section class="panel active" id="records"><div class="intro"><span class="label">РАЗДЕЛ 01 · ОСНОВА ВИДЕООТЗЫВА</span><h2>Сохранённые фрагменты</h2><p>Цитаты, наблюдения и заметки, связанные с рассказом в видеорецензии. Здесь будут появляться материалы из сценария.</p></div><div class="entry"><div class="entry-meta">ЗАПИСЬ 001 <span>ЦИТАТА / ФРАГМЕНТ</span></div><h3>Архив пока не заполнен</h3><p>После добавления сценария здесь появятся выбранные цитаты, атмосферные описания и важные фрагменты трилогии.</p><div class="entry-foot">ИСТОЧНИК: ТРИЛОГИЯ «КРИПТЫ ТЕРРЫ»</div></div><div class="entry extra"><div class="entry-meta">ДОПОЛНИТЕЛЬНЫЙ МАТЕРИАЛ</div><h3>Заметки архивариуса</h3><p>Небольшие дополнительные детали, которые не вошли в видео, но помогают глубже погрузиться в историю.</p></div></section>
-<section class="panel" id="people"><div class="intro"><span class="label">РАЗДЕЛ 02 · ДОСЬЕ ПЕРСОН</span><h2>Лица расследования</h2><p>Ключевые персонажи трилогии и их связи. Карточки будут основаны на твоём сценарии.</p></div><div class="people-grid"><article class="person"><b>Эразм Кроул</b><small>ИНКВИЗИТОР</small><p>Досье готовится к заполнению.</p></article><article class="person"><b>Люче Спиноза</b><small>АКОЛИТ</small><p>Досье готовится к заполнению.</p></article></div></section>
-<section class="panel" id="board"><div class="intro"><span class="label">РАЗДЕЛ 03 · СВЯЗИ И УЛИКИ</span><h2>Доска расследования</h2><p>Схема важных событий, улик и взаимосвязей — только то, что действительно важно для твоего отзыва.</p></div><div class="board"><div class="board-node">ДЕЛО VT-001<br><b>КРИПТЫ ТЕРРЫ</b></div><div class="board-lines">↓　　↙　　↘</div><div class="board-row"><div>ПЕРСОНЫ</div><div>СОБЫТИЯ</div><div>УЛИКИ</div></div><p class="muted">Содержимое схемы будет добавлено после разбора сценария.</p></div></section>
-<section class="panel" id="materials"><div class="intro"><span class="label">РАЗДЕЛ 04 · СПРАВОЧНЫЕ МАТЕРИАЛЫ</span><h2>Материалы дела</h2><p>Небольшая справка, которая помогает ориентироваться в мире трилогии, не превращая архив в энциклопедию.</p></div><div class="material-list"><div><b>Терра</b><span>Краткая справка и особенности места действия.</span></div><div><b>Термины</b><span>Небольшой словарь специфических понятий.</span></div><div><b>Хронология</b><span>Ключевые события в необходимом порядке.</span></div><div><b>Организации</b><span>Только структуры, важные для трилогии.</span></div></div></section>
-<section class="panel" id="classified"><div class="intro"><span class="label">РАЗДЕЛ 05 · УРОВЕНЬ ДОПУСКА IV</span><h2>Засекреченные данные</h2><p>Внимание: далее могут содержаться сюжетные спойлеры.</p></div><div class="redacted"><div class="stamp">ДОСТУП ОГРАНИЧЕН</div><h3>Сведения засекречены</h3><p>Раздел будет заполнен спойлерами и сюжетными поворотами. Перед просмотром будет ясно указано, что здесь есть раскрытие сюжета.</p></div></section><footer>МАТЕРИАЛЫ АРХИВА · HERETICDIARY · VT-001</footer></main></div><script src="js/cogitator.js"></script></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101713">
+<title>Имперский когитатор — Крипты Терры</title>
+<link rel="stylesheet" href="css/cogitator.css">
+</head>
+<body>
+<header class="top">
+  <a href="index.html" class="brand">← HERETIC DIARY / КРИПТЫ ТЕРРЫ</a>
+  <div class="status"><i></i> СИСТЕМА АКТИВНА <span>ДОПУСК: III</span></div>
+</header>
+<div class="layout">
+<aside class="sidebar">
+  <div class="side-title">АРХИВ ДЕЛА <b>VT-001</b></div>
+  <div class="side-sub">VAULTS OF TERRA / INQUISITION</div>
+  <nav class="archive-nav" aria-label="Архивные разделы">
+    <button class="nav-main active" data-page="overview"><span class="nav-number">00</span><span>Досье трилогии</span></button>
+    <div class="nav-group">
+      <button class="nav-main" data-toggle="terra" aria-expanded="false"><span class="nav-number">01</span><span>Архив Терры</span><i class="chevron">›</i></button>
+      <div class="nav-sub" id="group-terra">
+        <button data-page="terra-portrait">Лицо Святой Терры</button>
+        <button data-page="terra-depths">Нижние уровни</button>
+        <button data-page="sanguinala">Праздник Сангвиналы</button>
+      </div>
+    </div>
+    <div class="nav-group">
+      <button class="nav-main" data-toggle="people" aria-expanded="false"><span class="nav-number">02</span><span>Досье персон</span><i class="chevron">›</i></button>
+      <div class="nav-sub" id="group-people">
+        <button data-page="crowl">Эразм Кроул</button>
+        <button data-page="spinoza">Люче Спиноза</button>
+        <button data-page="rev">Мальдо Рев</button>
+        <button data-page="hazad">Ниир Хазад</button>
+        <button data-page="gorghius">Горгий</button>
+        <button data-page="others">Другие фигуранты</button>
+      </div>
+    </div>
+    <div class="nav-group">
+      <button class="nav-main" data-toggle="investigation" aria-expanded="false"><span class="nav-number">03</span><span>Материалы расследования</span><i class="chevron">›</i></button>
+      <div class="nav-sub" id="group-investigation">
+        <button data-page="false-angel">Ложный Ангел</button>
+        <button data-page="golden-throne">Золотой Трон</button>
+        <button data-page="hollow-mountain">Полая гора и Астрономикон</button>
+        <button data-page="rift">Кадия и Великий разлом</button>
+        <button data-page="stories">Сопутствующие рассказы</button>
+      </div>
+    </div>
+    <div class="nav-group">
+      <button class="nav-main sealed" data-toggle="classified" aria-expanded="false"><span class="nav-number">04</span><span>Засекреченные данные</span><i class="chevron">›</i></button>
+      <div class="nav-sub" id="group-classified">
+        <button data-page="spoilers">Сюжетные раскрытия</button>
+      </div>
+    </div>
+  </nav>
+  <div class="side-foot">TERRA · IMPERIAL PALACE<br>МАТЕРИАЛЫ ДЕЛА СОХРАНЕНЫ</div>
+</aside>
+<main class="screen">
+  <div class="screen-head">
+    <div><small>МАРШРУТ / <span id="crumb">ДОСЬЕ ТРИЛОГИИ</span></small><h1 id="heading">Досье трилогии</h1></div>
+    <div class="lights"><i></i><i></i><i></i></div>
+  </div>
+  <section class="page active" id="overview">
+    <div class="intro"><span class="label">АРХИВНОЕ ДЕЛО VT-001 · ОБЗОР</span><h2>Крипты Терры</h2>
+      <p>Трилогия Криса Райта — скандалы, интриги и расследования Инквизиции в самых мрачных уголках Святой Терры. Выберите том, чтобы открыть его досье, или воспользуйтесь разделами архива слева.</p>
+    </div>
+    <div class="book-grid">
+      <button class="book-card" data-page="terra-portrait">
+        <span class="book-cover"><img src="https://books.google.com/books/content?id=z51czwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Обложка книги Прогнивший трон" loading="lazy"></span>
+        <span class="book-index">ТОМ I · 001</span><strong>Прогнивший трон</strong><small>THE CARRION THRONE</small>
+        <span class="book-hint">Открыть записи тома ↗</span>
+      </button>
+      <button class="book-card" data-page="hollow-mountain">
+        <span class="book-cover"><img src="https://books.google.com/books/content?id=wOz0xgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Обложка книги Полая гора" loading="lazy"></span>
+        <span class="book-index">ТОМ II · 002</span><strong>Полая гора</strong><small>THE HOLLOW MOUNTAIN</small>
+        <span class="book-hint">Открыть записи тома ↗</span>
+      </button>
+      <button class="book-card" data-page="spoilers">
+        <span class="book-cover"><img src="https://books.google.com/books/content?id=cudtzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Обложка книги Тёмный город" loading="lazy"></span>
+        <span class="book-index">ТОМ III · 003</span><strong>Тёмный город</strong><small>THE DARK CITY</small>
+        <span class="book-hint">Открыть записи тома ↗</span>
+      </button>
+    </div>
+    <div class="archive-note"><span class="note-mark">✦</span><div><b>Примечание архивариуса</b><p>Основу досье составляют заметки и цитаты из видеорецензии. Дополнительные пояснения отмечены отдельно. В материалах присутствуют спойлеры.</p></div></div>
+  </section>
+
+  <section class="page" id="terra-portrait">
+    <div class="intro"><span class="label">АРХИВ ТЕРРЫ · ЗАПИСЬ 001</span><h2>Лицо Святой Терры</h2><p>Первое знакомство Люче Спинозы с Террой становится для читателя возможностью увидеть столицу Империума не только как святыню, но и как огромный, истощённый мир.</p></div>
+    <article class="quote-entry"><div class="entry-meta">ЦИТАТА 001 <span>ПРОГНИВШИЙ ТРОН</span></div><blockquote>«Святая Терра — настоящее чудо Галактики, изумляющее до глубины души. Ни один драгоценный камень не сверкал столь ярко, и ни одна язва не была столь зловонной».</blockquote><p class="comment">Святая, величественная, центр Империума… а по факту гнилая яма. Простите, любители Терры, но это Крис Райт сказал, не я.</p><div class="entry-foot">ИСТОЧНИК: СЦЕНАРИЙ ВИДЕООТЗЫВА · ЦИТАТА ИЗ РОМАНА</div></article>
+    <article class="quote-entry"><div class="entry-meta">ЦИТАТА 002 <span>ПРОГНИВШИЙ ТРОН</span></div><blockquote>«Население Терры, как безнадежный опиумный наркоман, никак не могло насытиться. Колыбель человечества, словно мерзкий, истощенный ребенок, скорчилась в центре населенных людьми звездных систем и вытягивала из разбросанных по Галактике регионов всю, до последней капли, энергию, засасывая ее в свою жадную бездну».</blockquote><p class="comment">Чем дальше Люче погружается в этот мир, тем сильнее становится ощущение, что парадная Терра — только верхушка огромной помойки.</p><div class="entry-foot">ИСТОЧНИК: СЦЕНАРИЙ ВИДЕООТЗЫВА · ЦИТАТА ИЗ РОМАНА</div></article>
+    <article class="quote-entry"><div class="entry-meta">ЦИТАТА 003 <span>ПРОГНИВШИЙ ТРОН</span></div><blockquote>«Настоящее лицо этого мира можно увидеть только опустившись на самый низ».</blockquote><p class="comment">И именно туда нам вместе с Люче и предстоит отправиться.</p><div class="entry-foot">ИСТОЧНИК: СЦЕНАРИЙ ВИДЕООТЗЫВА · ЦИТАТА ИЗ РОМАНА</div></article>
+  </section>
+
+  <section class="page" id="terra-depths">
+    <div class="intro"><span class="label">АРХИВ ТЕРРЫ · ЗАПИСЬ 002</span><h2>Нижние уровни</h2><p>Терра открывается Спинозе постепенно: парадный образ Святой планеты сменяется её неприглядной изнанкой.</p></div>
+    <article class="entry"><div class="entry-meta">НАБЛЮДЕНИЕ АРХИВАРИУСА <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Парадная сторона и изнанка</h3><p>В сценарии отдельно отмечено, как Райт противопоставляет величие Терры её истощению. По мере погружения Люче в расследование становится заметно, что настоящее лицо мира скрыто далеко от торжественных фасадов.</p><div class="entry-foot">ОСНОВА: ЛИЧНОЕ НАБЛЮДЕНИЕ ИЗ ВИДЕООТЗЫВА</div></article>
+  </section>
+
+  <section class="page" id="sanguinala">
+    <div class="intro"><span class="label">АРХИВ ТЕРРЫ · ЗАПИСЬ 003</span><h2>Праздник Сангвиналы</h2><p>Спиноза прибывает на Терру в разгар подготовки праздника в честь Сангвиния и его подвига.</p></div>
+    <article class="entry"><div class="entry-meta">КОНТЕКСТ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Память о Сангвинии</h3><p>Видеосценарий отмечает праздничную атмосферу и контраст между почитанием героя и мрачной реальностью Терры.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
+  </section>
+
+  <section class="page" id="crowl">
+    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 001</span><h2>Эразм Кроул</h2><p>Инквизитор, работодатель Спинозы и центральная фигура расследования.</p></div>
+    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Инквизитор с собственными методами</h3><p>Опытный, жёсткий, подозрительный и циничный человек. Первое впечатление о Кроуле складывается из образа в монолитной чёрной броне и сцены допроса. Он ближе к радикалам, тогда как Спиноза в начале истории придерживается строгих принципов.</p><p>У Кроула не просто небольшая группа помощников: в его распоряжении крепость, штат работников, охрана и оперативники.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА · ОБРАЗ И ЛИЧНОЕ ВПЕЧАТЛЕНИЕ</div></article>
+  </section>
+
+  <section class="page" id="spinoza">
+    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 002</span><h2>Люче Спиноза</h2><p>Дознаватель, прибывшая на Терру и поступившая на службу к Эразму Кроулу.</p></div>
+    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ВСЯ ТРИЛОГИЯ</span></div><h3>От принципов к самостоятельности</h3><p>В начале истории Спиноза прямолинейна, принципиальна и готова полностью посвятить себя служению Империуму. Она не привыкла к уловкам и компромиссам.</p><p>По мере событий её взгляд на наставника и саму систему меняется. Спинозе приходится самостоятельно решать, где заканчивается служение Императору и начинается одержимость расследованием.</p><blockquote>«Как-то раз вы сказали, что хотели переделать меня… вы преуспели».</blockquote><div class="entry-foot">ИСТОЧНИК: СЦЕНАРИЙ ВИДЕООТЗЫВА · ФИНАЛЬНАЯ ЦИТАТА</div></article>
+  </section>
+
+  <section class="page" id="rev">
+    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 003</span><h2>Мальдо Рев</h2><p>Капитан штурмовиков и один из ближайших людей Кроула.</p></div>
+    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Верный помощник</h3><p>Военный специалист, который помогает инквизитору в расследовании. Рев очень предан Кроулу, понимает его с полуслова и работает с ним уже долгие годы.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
+  </section>
+
+  <section class="page" id="hazad">
+    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 004</span><h2>Ниир Хазад</h2><p>Новый член команды Кроула, появляющийся во второй книге.</p></div>
+    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ПОЛАЯ ГОРА</span></div><h3>Ассасин</h3><p>Хазад была связана с расследованием Кроула ещё в первой книге. В команде она становится крайне опасным специалистом, которого отправляют туда, где обычные методы уже не работают.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
+  </section>
+
+  <section class="page" id="gorghius">
+    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 005</span><h2>Горгий</h2><p>Череп-сервитор, который сопровождает историю Кроула на протяжении трилогии.</p></div>
+    <article class="entry"><div class="entry-meta">ПРОФИЛЬ <span>ТЁМНЫЙ ГОРОД</span></div><h3>Хранитель хроники</h3><p>Как выясняется, Горгий способен сохранять часть своего сознания и ведёт своеобразную хронику будней Кроула. Через его записи Спиноза узнаёт наставника с другой стороны — таким, каким он был до того, как Терра нанесла ему непоправимый ущерб.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
+  </section>
+
+  <section class="page" id="others">
+    <div class="intro"><span class="label">ДОСЬЕ ПЕРСОН · 006</span><h2>Другие фигуранты</h2><p>Персонажи, которых ты отдельно отметила в сценарии.</p></div>
+    <article class="entry"><div class="entry-meta">АРХИВИСТ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Юлия Гук</h3><p>Архивист Кроула. Не главный герой, но, по твоему замечанию, интересная личность, добавляющая книге атмосферу. И ещё вы тёзки.</p></article>
+    <article class="entry"><div class="entry-meta">КУСТОДЕС <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Наврадаран</h3><p>Кустодес, знакомство с которым происходит в ходе расследования Кроула. В сценарии отдельно отмечен странный поворот с освобождением Рева из крепости Адептус Арбитрес.</p></article>
+    <article class="entry"><div class="entry-meta">ЛОРД ТЕРРЫ <span>ТЁМНЫЙ ГОРОД</span></div><h3>Клеопатра Аркс</h3><p>Одна из Лордов Терры. В сценарии упоминается её назначенный помощник, препятствующий цели Спинозы и Кроула — спасти Золотой Трон.</p></article>
+  </section>
+
+  <section class="page" id="false-angel">
+    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 001</span><h2>Ложный Ангел</h2><p>Дело, с которого начинается расследование Кроула.</p></div>
+    <article class="entry"><div class="entry-meta">УЛИКА / КУЛЬТ <span>ПРОГНИВШИЙ ТРОН</span></div><h3>Ритуальные убийства</h3><p>Кроул и его команда расследуют серию странных ритуальных убийств на Терре, связанных с таинственным культом, известным как «Ложный Ангел». Постепенно становится ясно, что за ними скрывается нечто гораздо более серьёзное — заговор, уходящий высоко, вплоть до Императорского дворца.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
+  </section>
+
+  <section class="page" id="golden-throne">
+    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 002</span><h2>Золотой Трон</h2><p>Тайна, которая постепенно вытесняет первоначальное дело о ритуальных убийствах.</p></div>
+    <article class="entry"><div class="entry-meta">КЛЮЧЕВАЯ ЛИНИЯ <span>ВСЯ ТРИЛОГИЯ</span></div><h3>Цена расследования</h3><p>В сценарии отмечено, как дело о культе отходит на второй план, а в центре оказываются Лорды Терры, ксеносы, договор и тайна, непосредственно затрагивающая Императора и Золотой Трон. В третьей книге цель Спинозы и Кроула — спасти Трон — становится одной из центральных задач.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
+  </section>
+
+  <section class="page" id="hollow-mountain">
+    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 003</span><h2>Полая гора и Астрономикон</h2><p>Название второй книги получает объяснение в ходе расследования.</p></div>
+    <article class="entry"><div class="entry-meta">СПРАВКА ИЗ ВИДЕООТЗЫВА <span>ПОЛАЯ ГОРА</span></div><h3>Что скрывается за названием</h3><p>Полая гора — название палаты Астрономикона, где находится сам Астрономикон и заседает один из Лордов Терры. Именно эта деталь стала для тебя одним из открытий второй книги.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА</div></article>
+  </section>
+
+  <section class="page" id="rift">
+    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 004</span><h2>Кадия и Великий разлом</h2><p>Момент, когда события книг складываются в общую картину современного лора.</p></div>
+    <article class="entry"><div class="entry-meta">ХРОНОЛОГИЧЕСКИЙ КОНТЕКСТ <span>ПОЛАЯ ГОРА</span></div><h3>«Мы потеряли Кадию»</h3><p>Эта фраза стала для тебя точкой, в которой части пазла сложились: повествование связано с текущими событиями вселенной, Великим разломом и его последствиями.</p><div class="entry-foot">ОСНОВА: ЛИЧНОЕ ВПЕЧАТЛЕНИЕ ИЗ ВИДЕООТЗЫВА</div></article>
+  </section>
+
+  <section class="page" id="stories">
+    <div class="intro"><span class="label">МАТЕРИАЛЫ РАССЛЕДОВАНИЯ · 005</span><h2>Сопутствующие рассказы</h2><p>Два рассказа, которые ты отдельно рекомендуешь учитывать при чтении истории.</p></div>
+    <article class="entry"><div class="entry-meta">РАССКАЗ <span>СЕРЕБРЯНЫЙ</span></div><h3>«Серебряный»</h3><p>Ближе знакомит читателя с Люче Спинозой и рассказывает, как она получила в своё распоряжение Серебряного — крозиус капелана. Его можно читать до первой книги, но в сценарии ты рекомендуешь всё-таки обратиться к нему после неё.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА · РЕКОМЕНДАЦИЯ ПО ПОРЯДКУ ЧТЕНИЯ</div></article>
+    <article class="entry"><div class="entry-meta">РАССКАЗ <span>ДОПРОС САЛЬВОРА ЛЕРМЕНТОВА</span></div><h3>«Допрос Сальвора Лерментова»</h3><p>Рассказ о реалиях Инквизиции. В нём на допросе появляется один из героев первой книги. Ты советуешь читать его после «Прогнившего трона»: даже благие намерения не отменяют последствий нарушения закона и конфликта с Инквизицией.</p><div class="entry-foot">ОСНОВА: СЦЕНАРИЙ ВИДЕООТЗЫВА · РЕКОМЕНДАЦИЯ ПО ПОРЯДКУ ЧТЕНИЯ</div></article>
+  </section>
+
+  <section class="page" id="spoilers">
+    <div class="intro"><span class="label">УРОВЕНЬ ДОПУСКА IV · СПОЙЛЕРЫ</span><h2>Засекреченные данные</h2><p>Далее раскрываются важные сюжетные события трилогии. Продолжайте только в том случае, если готовы к спойлерам.</p></div>
+    <div class="redacted"><div class="stamp">ДОСТУП РАЗРЕШЁН</div><h3>Финальные события</h3><p>В третьей книге Спиноза продолжает поиски Кроула, узнаёт о его прошлом через записи Горгия и сталкивается с борьбой за спасение Золотого Трона. Финальная фраза их разговора становится для тебя эмоциональным завершением истории: «Как-то раз вы сказали, что хотели переделать меня… вы преуспели».</p></div>
+  </section>
+  <footer>МАТЕРИАЛЫ АРХИВА · HERETICDIARY · VT-001</footer>
+</main>
+</div>
+<script src="js/cogitator.js"></script>
+</body></html>
