@@ -1,0 +1,26 @@
+{
+  "carrion": {
+    "title": "Прогнивший трон",
+    "original": "THE CARRION THRONE",
+    "year": "2017",
+    "order": "1 из 3",
+    "cover": "images/carrion-throne.webp",
+    "author": "Крис Райт / Chris Wraight"
+  },
+  "hollow": {
+    "title": "Полая гора",
+    "original": "THE HOLLOW MOUNTAIN",
+    "year": "2019",
+    "order": "2 из 3",
+    "cover": "images/hollow-mountain.webp",
+    "author": "Крис Райт / Chris Wraight"
+  },
+  "dark": {
+    "title": "Тёмный город",
+    "original": "THE DARK CITY",
+    "year": "2022",
+    "order": "3 из 3",
+    "cover": "images/dark-city.webp",
+    "author": "Крис Райт / Chris Wraight"
+  }
+}
