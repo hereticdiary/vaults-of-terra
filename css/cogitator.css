@@ -49,3 +49,9 @@
 .glossary-layout.no-image{grid-template-columns:minmax(0,1fr);max-width:900px}
 .glossary-layout.no-image .glossary-copy{grid-column:1}
 @media(max-width:760px){.glossary-layout{grid-template-columns:minmax(0,1fr);width:92%;gap:18px;overflow:visible}.glossary-image{width:min(100%,360px);max-height:400px;margin:0 auto}.glossary-copy{grid-column:1}.glossary-heading{font-size:25px;margin-bottom:14px}.glossary-fact{grid-template-columns:minmax(92px,.65fr) minmax(0,1.35fr);gap:10px;padding:10px 0}.glossary-fact span{font-size:10px}.glossary-fact strong{font-size:13px}.glossary-description{grid-column:1}.glossary-description #quote{font-size:15px;line-height:1.5}}
+
+/* Final glossary refinements */
+.glossary-layout{grid-template-columns:max-content minmax(0,1fr);column-gap:clamp(24px,3vw,44px)}
+.glossary-image{display:block;width:auto;max-width:100%;height:clamp(300px,34vw,470px);max-height:470px;object-fit:contain;object-position:center;margin:0;border:1px solid rgba(216,183,107,.5);box-shadow:none;background:transparent}
+.glossary-copy{min-width:0}
+@media(max-width:760px){.glossary-layout{grid-template-columns:minmax(0,1fr)}.glossary-image{width:auto;height:auto;max-width:min(100%,360px);max-height:400px;margin:0 auto}}
