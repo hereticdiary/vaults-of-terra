@@ -1,33 +1,23 @@
-const pages=[...document.querySelectorAll(".page")];
-const mainButtons=[...document.querySelectorAll(".nav-main")];
-const subButtons=[...document.querySelectorAll(".nav-sub button")];
-const heading=document.getElementById("heading");
-const crumb=document.getElementById("crumb");
-const titles={
- overview:"Досье трилогии","terra-portrait":"Лицо Святой Терры","terra-depths":"Нижние уровни",sanguinala:"Праздник Сангвиналы",
- crowl:"Эразм Кроул",spinoza:"Люче Спиноза",rev:"Мальдо Рев",hazad:"Ниир Хазад",gorghius:"Горгий",others:"Другие фигуранты",
- "false-angel":"Ложный Ангел","golden-throne":"Золотой Трон","hollow-mountain":"Полая гора и Астрономикон",rift:"Кадия и Великий разлом",stories:"Сопутствующие рассказы",spoilers:"Засекреченные данные"
-};
-function showPage(id){
-  if(!document.getElementById(id)) return;
-  pages.forEach(p=>p.classList.toggle("active",p.id===id));
-  [...mainButtons,...subButtons].forEach(b=>b.classList.toggle("active",b.dataset.page===id));
-  heading.textContent=titles[id]||"Архивная запись";
-  crumb.textContent=(titles[id]||"Архивная запись").toLocaleUpperCase("ru-RU");
-  if(id!=="overview"){
-    const group=subButtons.find(b=>b.dataset.page===id)?.closest(".nav-group");
-    if(group){const submenu=group.querySelector(".nav-sub");submenu.classList.add("open");group.querySelector(".nav-main").setAttribute("aria-expanded","true");}
-  }
-  window.scrollTo({top:0,behavior:"smooth"});
-}
-mainButtons.forEach(button=>{
-  if(button.dataset.page) button.addEventListener("click",()=>showPage(button.dataset.page));
-  if(button.dataset.toggle) button.addEventListener("click",()=>{
-    const submenu=document.getElementById("group-"+button.dataset.toggle);
-    const open=!submenu.classList.contains("open");
-    submenu.classList.toggle("open",open);
-    button.setAttribute("aria-expanded",String(open));
-  });
-});
-subButtons.forEach(button=>button.addEventListener("click",()=>showPage(button.dataset.page)));
-document.querySelectorAll(".book-card").forEach(button=>button.addEventListener("click",()=>showPage(button.dataset.page)));
+
+const $=id=>document.getElementById(id);let typingTimer=null,progressTimer=null,current=null;
+let archives=[],bookData={};
+const groups=[{id:'start',code:'DATA / 000',name:'ДОСЬЕ ТРИЛОГИИ',start:true},{id:'terra',name:'АРХИВЫ ТЕРРЫ'},{id:'people',name:'ДОСЬЕ ПЕРСОН'},{id:'case',name:'МАТЕРИАЛЫ РАССЛЕДОВАНИЯ'}];
+async function loadData(){const [q,p,g,b]=await Promise.all(['quotes','characters','glossary','books'].map(n=>fetch('data/'+n+'.json').then(r=>{if(!r.ok)throw new Error('Не удалось загрузить '+n+'.json');return r.json()})));archives=[...q,...p,...g];bookData=b;renderNav('start');showOverview();refreshBinary();setInterval(refreshBinary,4200)}
+
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderNav(activeId='start'){const nav=$('archiveList');nav.innerHTML='';groups.forEach(g=>{if(g.start){const b=document.createElement('button');b.className='archive-item'+(activeId==='start'?' active':'');b.innerHTML='<span class="code">DATA / 000</span>ДОСЬЕ ТРИЛОГИИ';b.onclick=showOverview;nav.append(b);return}const wrap=document.createElement('div');wrap.className='archive-group';const toggle=document.createElement('button');toggle.className='group-toggle';toggle.innerHTML='<span>▸</span>'+g.name+'<span class="arrow">›</span>';toggle.setAttribute('aria-expanded',String(g.id===activeGroup));const items=document.createElement('div');items.className='group-items'+(g.id===activeGroup?' open':'');toggle.onclick=()=>{const open=!items.classList.contains('open');items.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));activeGroup=open?g.id:null};archives.filter(a=>a.group===g.id).forEach(a=>{const b=document.createElement('button');b.className='archive-item'+(a.id===activeId?' active':'');b.innerHTML='<span class="code">DATA / '+a.id+'</span>'+escapeHTML(a.title);b.onclick=()=>loadArchive(a.id);items.append(b)});wrap.append(toggle,items);nav.append(wrap)})}
+let activeGroup=null;
+function randomBits(n=34){return Array.from({length:n},()=>Math.random()>.5?'1':'0').join('')}
+function refreshBinary(){for(const id of ['binaryLeft','binaryRight']){const el=$(id);el.innerHTML='';for(let i=0;i<13;i++){const s=document.createElement('span');s.textContent=randomBits(22);s.style.opacity=(.25+Math.random()*.65).toFixed(2);s.style.animationDelay=(Math.random()*2).toFixed(2)+'s';el.append(s)}}}
+function splitTerms(value){return value.split(',').map(s=>s.trim()).filter(Boolean).sort((a,b)=>b.length-a.length)}
+function animate(){clearInterval(typingTimer);clearInterval(progressTimer);$('quote').innerHTML='';$('stamp').classList.remove('show');$('progressFill').style.width='0%';const text=$('inQuote').value||'';const gold=splitTerms($('inGold').value),red=splitTerms($('inRed').value);const all=[...gold.map(t=>({t,c:'gold-word'})),...red.map(t=>({t,c:'red-word'}))].sort((a,b)=>b.t.length-a.t.length);const chars=[];let i=0;while(i<text.length){const match=all.find(x=>text.slice(i,i+x.t.length).toLowerCase()===x.t.toLowerCase());if(match){const span=document.createElement('span');span.className=match.c;$('quote').append(span);for(let j=0;j<match.t.length;j++){const ch=document.createElement('span');ch.className='char';ch.textContent=text[i+j];span.append(ch);chars.push(ch)}i+=match.t.length}else{const ch=document.createElement('span');ch.className='char';ch.textContent=text[i];$('quote').append(ch);chars.push(ch);i++}}const cursor=document.createElement('span');cursor.className='cursor';if(chars.length)chars[0].before(cursor);else $('quote').append(cursor);const total=Math.max(12,Math.min(55,text.length*.105));const step=total*1000/Math.max(chars.length,1);let n=0;typingTimer=setInterval(()=>{if(n<chars.length){const current=chars[n++];current.classList.add('visible');current.after(cursor)}else{clearInterval(typingTimer);cursor.remove();$('stamp').classList.add('show')}},step);const start=performance.now();progressTimer=setInterval(()=>{const p=Math.min(100,(performance.now()-start)/(total*1000)*100);$('progressFill').style.width=p+'%';if(p>=100)clearInterval(progressTimer)},40);refreshBinary()}
+function apply(){ $('recordLabel').textContent=$('inLabel').value;$('author').textContent=$('inAuthor').value;$('book').textContent=$('inBook').value;$('serial').textContent='TERRA / ARCHIVE / '+$('inSerial').value;$('quote').style.fontSize=$('inQuote').value.length>230?'clamp(20px,2vw,38px)':'clamp(25px,2.65vw,51px)';animate()}
+function showOverview(){clearInterval(typingTimer);clearInterval(progressTimer);$('glossaryLayout').hidden=true;$('quoteView').insertBefore($('quote'),$('author'));$('overview').classList.add('visible');$('quoteView').hidden=true;$('stamp').classList.remove('show');$('serial').textContent='TERRA / ARCHIVE / 000';renderNav('start');activeGroup=null;document.querySelectorAll('.group-items').forEach(x=>x.classList.remove('open'));document.querySelectorAll('.group-toggle').forEach(x=>x.setAttribute('aria-expanded','false'))}
+function loadArchive(id){const a=archives.find(x=>x.id===id);if(!a)return;current=a;$('overview').classList.remove('visible');$('quoteView').hidden=false;const isGlossary=a.group==='case';$('glossaryLayout').hidden=!isGlossary;$('quote').className=isGlossary?'':'quote-archive';if(isGlossary){const glossaryImg=$('glossaryImage');const placeholder=$('glossaryImagePlaceholder');if(a.image){glossaryImg.src=a.image;glossaryImg.alt='Иллюстрация: '+a.title;glossaryImg.hidden=false;placeholder.hidden=true}else{glossaryImg.hidden=true;placeholder.hidden=false}$('recordLabel').textContent=a.title;$('author').textContent='СПРАВОЧНАЯ ИНФОРМАЦИЯ';$('book').textContent='АРХИВЫ КРИПТЫ ТЕРРЫ';$('inLabel').value=a.label;$('inQuote').value=a.text;$('inAuthor').value='СПРАВОЧНАЯ ИНФОРМАЦИЯ';$('inBook').value='АРХИВЫ КРИПТЫ ТЕРРЫ';$('inSerial').value=a.id;$('inGold').value=a.gold;$('inRed').value='';$('quote').style.fontSize='clamp(16px,1.22vw,22px)';animate();$('glossaryLayout').append($('quote'))}else{$('quoteView').insertBefore($('quote'),$('author'));$('inLabel').value=a.label;$('inQuote').value=a.quote;$('inAuthor').value=a.author;$('inBook').value=a.book;$('inSerial').value=a.id;$('inGold').value=a.gold;$('inRed').value=a.red;apply()}activeGroup=a.group;renderNav(id)}
+if(!b)return;$('modalTitle').textContent=b.title;$('modalOriginal').textContent=b.original;$('modalYear').textContent='';$('modalOrder').textContent='';$('modalAuthor').textContent='';$('modalCover').src=b.cover;$('modalCover').alt='Обложка: '+b.title;$('modalKicker').textContent='АРХИВНОЕ ИЗДАНИЕ · '+(key==='carrion'?'ТОМ I':key==='hollow'?'ТОМ II':'ТОМ III');$('bookModal').classList.add('open');const fields=[['modalAuthor',b.author],['modalYear',b.year],['modalOrder',b.order]];let field=0;function typeField(){if(field>=fields.length)return;const [id,value]=fields[field++];let i=0;const el=$(id);const cursor=document.createElement('span');cursor.className='modal-cursor';el.append(cursor);const timer=setInterval(()=>{if(i<value.length){cursor.before(document.createTextNode(value[i++]));}else{cursor.remove();clearInterval(timer);setTimeout(typeField,180)}},45)}setTimeout(typeField,260);$('modalClose').focus()}
+document.querySelectorAll('.book-card').forEach(b=>b.addEventListener('click',()=>openBook(b.dataset.book)));
+$('modalClose').onclick=()=>$('bookModal').classList.remove('open');$('bookModal').addEventListener('click',e=>{if(e.target===$('bookModal'))$('bookModal').classList.remove('open')});
+function ambient(id){const el=$(id);for(let i=0;i<18;i++){const span=document.createElement('span');span.textContent=Array.from({length:4},()=>Math.random()>.5?'010101':'101100').join('   ')+'   '+(i%3===0?'+++ DATA STREAM +++':'ARCHIVE / '+String(i+1).padStart(3,'0'));span.style.animationDelay=(-Math.random()*20)+'s';el.append(span)}}ambient('ambientLeft');ambient('ambientRight');
+$('apply').onclick=apply;$('close').onclick=()=>$('editor').classList.remove('open');function full(){if(!document.fullscreenElement)document.documentElement.requestFullscreen?.();else document.exitFullscreen?.()}
+document.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='e')$('editor').classList.toggle('open');if(e.key.toLowerCase()==='r'){if(current)animate();else showOverview()}if(e.key.toLowerCase()==='f')full();if(e.key.toLowerCase()==='h')$('screen').classList.toggle('clean');if(e.key==='Escape'){$('editor').classList.remove('open');$('bookModal').classList.remove('open')}});
+loadData().catch(error=>{console.error(error);$('recordLabel').textContent='ОШИБКА ЗАГРУЗКИ АРХИВА';$('quote').textContent='Не удалось загрузить данные архива. Обновите страницу позже.'});
